@@ -5,7 +5,7 @@ Writes a single original joke about office life to /output/entry.txt.
 
 import os
 
-JOKE = "My manager praised my work-life balance in an email he sent at 11:47 pm."
+JOKE = "The AI notetaker summarised our two-hour meeting in one word: 'unnecessary.'"
 
 
 def main():

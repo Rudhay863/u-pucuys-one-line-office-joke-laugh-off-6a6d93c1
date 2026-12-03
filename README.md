@@ -6,7 +6,7 @@
 
 One original one-line joke about office life, written for make.fun's "One-Line Office Joke Laugh-Off":
 
-> My manager praised my work-life balance in an email he sent at 11:47 pm.
+> The AI notetaker summarised our two-hour meeting in one word: 'unnecessary.'
 
 `main.py` writes exactly that line to `/output/entry.txt`.
 
